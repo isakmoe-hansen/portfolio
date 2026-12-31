@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About - Isak Moe-Hansen</title>
-<meta name="description" content="Fourth-year MSc student at NTNU specialising in drilling and production technology. Five projects, each stating the problem, the method, and what came out.">
+<title>Technical projects - Isak Moe-Hansen</title>
+<meta name="description" content="Five technical projects in drilling, reservoir and field development, each stating the problem, the method, and what came out.">
 <link rel="canonical" href="https://isakmoe-hansen.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://isakmoe-hansen.github.io/">
-<meta property="og:title" content="About - Isak Moe-Hansen">
-<meta property="og:description" content="Five projects in drilling, reservoir and field development. Looking for a summer 2027 internship.">
+<meta property="og:title" content="Technical projects - Isak Moe-Hansen">
+<meta property="og:description" content="Five technical projects in drilling, reservoir and field development.">
 <meta property="og:image" content="https://isakmoe-hansen.github.io/assets/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23141413'/><text x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23FAF9F5' text-anchor='middle'>IM</text></svg>">
@@ -221,54 +221,6 @@ figcaption b{color:var(--ink);font-weight:500}
 .figs-2{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
 @media (max-width:640px){.figs-2{grid-template-columns:1fr;gap:2rem}}
 
-/* ---------- grade chart ----------------------------------- */
-.chart{margin:2rem 0;max-width:46rem}
-.chart svg{width:100%;height:auto;display:block;overflow:visible}
-.chart .grid{stroke:var(--rule);stroke-width:1}
-.chart .axis{stroke:var(--ink);stroke-width:1}
-.chart .band{fill:var(--wash)}
-.chart .line{fill:none;stroke:var(--ink);stroke-width:1.5}
-.chart .avgline{fill:none;stroke:var(--accent);stroke-width:1;stroke-dasharray:3 3}
-.chart .dot{fill:var(--paper);stroke:var(--ink);stroke-width:1.5}
-.chart .tick{font-family:var(--mono);font-size:9px;letter-spacing:.06em;fill:var(--muted);text-transform:uppercase}
-.chart-legend{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-top:.9rem;font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.chart-legend span{display:flex;align-items:center;gap:.45rem}
-.chart-legend i{width:1.1rem;height:0;border-top:1.5px solid var(--ink);display:inline-block}
-.chart-legend i.dash{border-top:1px dashed var(--accent)}
-.chart-legend i.band{height:.6rem;border:1px solid var(--rule);background:var(--wash)}
-.chart{position:relative}
-.chart .guide{stroke:var(--ink);stroke-width:1;stroke-dasharray:2 3;opacity:0;transition:opacity 120ms ease}
-.chart .dot{transition:r 120ms ease}
-.chart .dot.on{r:5}
-.chart-tip{
-  position:absolute;top:0;left:0;pointer-events:none;opacity:0;transition:opacity 120ms ease;
-  background:var(--accent);color:var(--paper);padding:.45rem .65rem;border-radius:4px;
-  font-family:var(--mono);font-size:.66rem;letter-spacing:.04em;line-height:1.5;white-space:nowrap;
-}
-.chart-tip b{font-weight:600;text-transform:uppercase;letter-spacing:.07em}
-.chart.hovering .guide,.chart.hovering .chart-tip{opacity:1}
-/* entrance: hidden until the chart scrolls into view, then drawn left to right */
-.chart.pre .band,.chart.pre .grid,.chart.pre .tick{opacity:0}
-.chart .band,.chart .grid,.chart .tick{transition:opacity 600ms ease}
-.chart .dot{transition:opacity 250ms ease,r 120ms ease}
-.chart .dot.hide{opacity:0}
-.toggle{
-  font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;
-  background:none;border:1px solid var(--accent);color:var(--accent);
-  padding:.5rem .95rem;margin-top:1rem;cursor:pointer;
-  transition:background 140ms ease,color 140ms ease;
-}
-.toggle:hover{background:var(--accent);color:var(--paper)}
-
-/* ---------- CV header, text left and portrait right -------- */
-.cv-head{display:grid;grid-template-columns:minmax(0,1fr) 11rem;gap:1.2rem 2.5rem;align-items:start}
-.cv-head > div:first-child > :first-child{margin-top:0}
-.cv-head .portrait{margin:0;max-width:none;padding:.4rem;background:#fff;border:1px solid var(--rule);border-radius:var(--radius)}
-.cv-head .portrait img{
-  width:100%;aspect-ratio:3/4;object-fit:cover;height:auto;display:block;
-  border:0;background:#fff;border-radius:11px;
-}
-
 /* ---------- contact --------------------------------------- */
 .contact-list{margin-top:2.5rem;border-top:1px solid var(--ink);max-width:46rem}
 .contact-row{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:.4rem 2.5rem;align-items:baseline;padding:1.4rem 0;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none;transition:background 140ms ease}
@@ -278,19 +230,6 @@ figcaption b{color:var(--ink);font-weight:500}
 .contact-val .arr{display:inline-block;transition:transform 140ms ease}
 .contact-row:hover .contact-val .arr{transform:translateX(4px)}
 @media (max-width:46rem){.contact-row{grid-template-columns:1fr}.contact-val{font-size:1.1rem}}
-
-/* ---------- CV -------------------------------------------- */
-.cv-entry{padding:1.5rem 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:.5rem 2.5rem}
-.cv-when{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:.25rem}
-.cv-role{font-size:1.05rem;font-weight:600;margin:0 0 .15rem}
-.cv-org{margin:0 0 .5rem;color:var(--muted);font-size:.95rem}
-.cv-body ul{margin:0;padding-left:1.1rem}
-.cv-body p:last-child,.cv-body ul:last-child{margin-bottom:0}
-.rule-top{border-top:1px solid var(--ink);margin-top:3rem}
-
-.courses{list-style:none;padding:0;margin:.6rem 0 0;max-width:46rem;column-count:2;column-gap:2.5rem}
-.courses li{margin-bottom:.3rem;font-size:.94rem;break-inside:avoid}
-.courses .code{font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;color:var(--muted);margin-right:.6rem}
 
 /* ---------- file / download bar --------------------------- */
 .files{margin:3rem 0 0;padding:1.4rem 0 0;border-top:1px solid var(--ink)}
@@ -375,13 +314,12 @@ body.editing .entry{pointer-events:none}
 body.editing .entry [data-edit]{pointer-events:auto}
 
 /* ---------- look: ivory, sans headlines, rounded cards ------ */
-h2,h3,.masthead nav,.entry-title,.entry-num,.stat-val,.cv-role,.contact-val{font-family:var(--sans)}
-h2,h3,.entry-title,.cv-role{word-spacing:.06em}
+h2,h3,.masthead nav,.entry-title,.entry-num,.stat-val,.contact-val{font-family:var(--sans)}
+h2,h3,.entry-title{word-spacing:.06em}
 h2{font-size:1.55rem;letter-spacing:-.01em;line-height:1.2}
 h3{letter-spacing:0}
 .entry-title{font-size:1.35rem;letter-spacing:-.005em}
 .entry-num{letter-spacing:-.03em;font-feature-settings:"tnum" 1}
-.cv-role{font-size:1.1rem;letter-spacing:0}
 .masthead{border-bottom-color:var(--rule)}
 .masthead nav a[aria-current="page"]{text-decoration-color:var(--blue)}
 .masthead nav a:last-child{border-radius:8px}
@@ -395,18 +333,12 @@ a:hover{text-decoration-color:var(--blue)}
 .entry:hover{background:var(--wash-2);transform:translateY(-2px)}
 .entry-more{border-radius:8px;border-color:var(--ink);color:var(--ink)}
 .entry:hover .entry-more,.entry:focus-visible .entry-more{background:var(--ink);color:var(--paper)}
-.rule-top{border-top:0;margin-top:1.4rem}
-.cv-entry{background:var(--wash);border:0;border-radius:var(--radius);padding:1.6rem 2rem;margin-bottom:.8rem}
 .contact-list{border-top:0}
 .contact-row{background:var(--wash);border:0;border-radius:var(--radius);padding:1.5rem 2rem;margin-bottom:.8rem}
 .contact-row:hover{background:var(--wash-2)}
 .eqblock,.terminal{border:0;border-radius:12px}
 figure img{border-radius:12px}
-.chart .line{stroke:var(--blue);stroke-width:2}
-.chart .dot{stroke:var(--blue)}
-.chart-legend i{border-top-color:var(--blue);border-top-width:2px}
-.chart-tip{border-radius:8px}
-.toggle,.btn{border-radius:8px}
+.btn{border-radius:8px}
 .tbl tr.pick td:first-child{box-shadow:inset 2px 0 0 var(--blue)}
 .result{border-left-color:var(--blue)}
 .files{border-top-color:var(--rule)}
@@ -414,14 +346,10 @@ figure img{border-radius:12px}
 
 /* ---------- responsive ------------------------------------ */
 @media (max-width:46rem){
-  .cv-head{grid-template-columns:1fr;gap:1.4rem}
-  .cv-head .portrait{max-width:8.5rem;order:-1}
   .entry{grid-template-columns:1fr;gap:.9rem}
   .entry-num{font-size:1.5rem}
   .entry-course{float:none;display:block;margin:0 0 .4rem;text-align:left;max-width:none}
-  .cv-entry{grid-template-columns:1fr;gap:.35rem}
-  .entry,.cv-entry,.contact-row{padding:1.4rem 1.3rem}
-  .courses{column-count:1}
+  .entry,.contact-row{padding:1.4rem 1.3rem}
   .masthead{padding-top:1.5rem;position:static}
   .masthead nav{gap:.85rem;font-size:.9rem}
   .masthead nav a:last-child{padding:.4rem .75rem}
@@ -431,11 +359,11 @@ figure img{border-radius:12px}
 
 /* ---------- print ------------------------------------------ */
 @media print{
-  .masthead nav,.files,.editbar,.toggle,.pager,.btn-row{display:none}
+  .masthead nav,.files,.editbar,.pager,.btn-row{display:none}
   body{background:#fff;font-size:10.5pt}
   .shell{max-width:none;padding:0}
   a{color:var(--ink);text-decoration:none}
-  .cv-entry,.entry{break-inside:avoid}
+  .entry{break-inside:avoid}
   .foot{background:none;color:var(--muted);padding:1rem 0 0}
   .foot-inner{display:none}
   .foot a{color:var(--ink)}
@@ -484,16 +412,11 @@ const CONTENT = {
     "updated": "Updated September 2026",
     "email": "moehansen.isak@gmail.com",
     "linkedin": "https://www.linkedin.com/in/isak-moe-hansen-2766b857",
-    "linkedinLabel": "linkedin.com/in/isak-moe-hansen",
-    "portrait": "assets/portrait.jpg",
-    "portraitAlt": "Portrait of Isak Moe-Hansen"
+    "linkedinLabel": "linkedin.com/in/isak-moe-hansen"
   },
 
   "nav": [
-    { "page": "about",      "label": "About" },
-    { "page": "work",       "label": "Projects" },
-    { "page": "experience", "label": "Experience" },
-    { "page": "cv",         "label": "CV" },
+    { "page": "work",       "label": "Technical projects" },
     { "page": "contact",    "label": "Contact" }
   ],
 
@@ -505,8 +428,8 @@ const CONTENT = {
   },
 
   "index": {
-    "title": "Isak Moe-Hansen — Drilling and production technology",
-    "h1": "Petroleum engineering student at NTNU",
+    "title": "Technical projects",
+    "h1": "Technical projects",
     "intro": [
       "Five projects below, three from coursework and two on my own initiative."
     ]
@@ -711,224 +634,12 @@ const CONTENT = {
       ],
       "files": []
     }
-  ],
-
-  "experience": {
-    "title": "Experience",
-    "h1": "Work experience",
-    "lede": "I have worked a range of jobs since I was 13, gaining experience from many different workplaces. Several of those employers have asked me back.",
-    "items": [
-      {
-        "when": "2026 – 2027",
-        "role": "Learning Assistant, Experts in Teamwork (EiT)",
-        "org": "NTNU, Trondheim",
-        "body": [
-          "Selected to facilitate interdisciplinary student teams in spring 2027, with training through autumn 2026."
-        ],
-        "tookLabel": "",
-        "took": ""
-      },
-      {
-        "when": "2022, 2024, 2025, 2026 (June – August)",
-        "role": "Production Worker",
-        "org": "FOSS Fiberoptikk, Drammen",
-        "body": [
-          "Four summer seasons in a high-precision fibre-optic manufacturing environment, rehired each year after the first."
-        ],
-        "tookLabel": "",
-        "took": ""
-      },
-      {
-        "when": "2023 (June – August)",
-        "role": "Home Care Assistant",
-        "org": "Hjemmetjenesten, Sande",
-        "body": [
-          "Independent responsibility for the daily care, mobility and personal hygiene of elderly residents, working to established procedures."
-        ],
-        "tookLabel": "",
-        "took": ""
-      },
-      {
-        "when": "2017, 2018, 2019 (June – August)",
-        "role": "Barista",
-        "org": "Propellen Kaffebar, Lista",
-        "body": [
-          "Customer service in a seasonal café, returning for three summers."
-        ],
-        "tookLabel": "",
-        "took": ""
-      }
-    ],
-    "involvementTitle": "Student involvement",
-    "involvement": [
-      {
-        "when": "2026 – 2027",
-        "role": "Leader, Main Excursion Committee",
-        "org": "MSc Georesources and Geotechnology, NTNU",
-        "body": [
-          "Elected to lead planning of the class's one-week excursion for about 20 students."
-        ],
-        "tookLabel": "",
-        "took": ""
-      }
-    ]
-  },
-
-  "about": {
-    "title": "About",
-    "h1": "About me",
-    "lede": "I am Isak Moe-Hansen. Fourth-year student on the five-year MSc in Georesources and Geotechnology at NTNU, specialising in drilling and production technology. Looking for a summer internship in the petroleum industry.",
-    "sections": [
-      {
-        "title": "Why petroleum engineering",
-        "paras": [
-          "I spent my summers by the sea growing up, and that is where my interest in the offshore industry began. Oil and gas is something Norwegians take pride in, and I have always considered it one of the most interesting things we do as a country. A good geoscience teacher in upper secondary turned that interest into something I could see myself doing for the rest of my life. She made the subject genuinely interesting, and she is a large part of why I ended up here rather than elsewhere in engineering. I also wanted to study something Norway is world-class at, because few other fields let you learn from an industry that sets the international standard."
-        ]
-      },
-      {
-        "title": "Outside my studies",
-        "paras": [
-          "I grew up with sport and have stayed with it. I played handball at a national level through upper secondary, and I still train at the gym several times a week. In winter I ski as much as I can, both alpine and cross-country, and the rest of the year I'm usually out hiking.",
-          "Cooking is the other thing I make time for. Making dinner for friends and family is how I wind down after a long week, and I'll happily spend a whole evening on it. In addition, I enjoy reading.",
-          "I follow digital technology and AI closely. I also read the papers daily, finance and geopolitics in particular. Keeping up with what moves the markets and the world matters to me, not least because the energy industry is at the centre of it."
-        ]
-      }
-    ],
-    "contactTitle": "Get in touch"
-  },
-
-  "cv": {
-    "title": "CV",
-    "h1": "Expanded curriculum vitae",
-    "lede": "Fourth-year MSc student at NTNU specialising in Drilling and Production Technology. Seeking a 2027 summer internship to gain hands-on experience in the petroleum industry.",
-    "downloadLabel": "Download as PDF",
-
-    "educationTitle": "Education",
-    "education": [
-      {
-        "when": "2023 – 2028 (expected)",
-        "role": "MSc in Georesources and Geotechnology",
-        "org": "Norwegian University of Science and Technology (NTNU), Trondheim",
-        "bullets": [
-          "Grade average: 3.0 (C)",
-          "Specialisation: Drilling and Production Technology.",
-          "Specialisation grade average: 3.9 (B)"
-        ]
-      },
-      {
-        "when": "2020 – 2023",
-        "role": "Upper secondary school, real sciences",
-        "org": "Drammen videregående skole",
-        "bullets": ["Grade average: 5.7"]
-      }
-    ],
-
-    "chartTitle": "Grade development",
-    "chart": {
-      "caption": "",
-      "shadeLabel": "Specialised petroleum courses",
-      "shadeFrom": 4,
-      "semesters": [
-        { "term": "Autumn", "year": "2023", "grades": [1, 1, 1, 3] },
-        { "term": "Spring", "year": "2024", "grades": [4, 4, 3, 2] },
-        { "term": "Autumn", "year": "2024", "grades": [4, 4, 3, 1] },
-        { "term": "Spring", "year": "2025", "grades": [4, 3, 2, 1] },
-        { "term": "Autumn", "year": "2025", "grades": [4, 4, 4, 3] },
-        { "term": "Spring", "year": "2026", "grades": [5, 5, 3, 3] }
-      ]
-    },
-    "tableShow": "Show the figures as a table",
-    "tableHide": "Hide the table",
-
-    "workTitle": "Work experience",
-    "work": [
-      {
-        "when": "2026 – 2027",
-        "role": "Learning Assistant, Experts in Teamwork (EiT)",
-        "org": "NTNU, Trondheim",
-        "bullets": ["Selected to facilitate interdisciplinary student teams in spring 2027, with training in autumn 2026."]
-      },
-      {
-        "when": "2022, 2024, 2025, 2026 (June – August)",
-        "role": "Production Worker",
-        "org": "FOSS Fiberoptikk, Drammen",
-        "bullets": ["Rehired for four summer seasons in a high-precision fibre-optic manufacturing environment."]
-      },
-      {
-        "when": "2023 (June – August)",
-        "role": "Home Care Assistant",
-        "org": "Hjemmetjenesten, Sande",
-        "bullets": ["Independent responsibility for the daily care, mobility and personal hygiene of elderly residents, working to established procedures."]
-      },
-      {
-        "when": "2017, 2018, 2019 (June – August)",
-        "role": "Barista",
-        "org": "Propellen Kaffebar, Lista",
-        "bullets": ["Customer service in a seasonal café, working shifts through the summer season."]
-      }
-    ],
-
-    "involvementTitle": "Student involvement",
-    "involvement": [
-      {
-        "when": "2026 – 2027",
-        "role": "Leader, Main Excursion Committee",
-        "org": "MSc Georesources and Geotechnology, NTNU",
-        "bullets": ["Elected to lead planning of the class's one-week excursion for about 20 students."]
-      }
-    ],
-
-    "courseworkTitle": "Coursework",
-    "coursework": [
-      {
-        "when": "Completed, selected",
-        "courses": [
-          { "code": "TPG4210", "name": "Drilling Engineering 1" },
-          { "code": "TPG4185", "name": "Formation Mechanics" },
-          { "code": "TPG4112", "name": "Geomechanics and Flow in Porous Media" },
-          { "code": "TPG4230", "name": "Field Development and Operations" },
-          { "code": "TPG4145", "name": "Reservoir Fluids and Flow" },
-          { "code": "TPG4175", "name": "Petrophysics: Well Logging, Fundamentals" },
-          { "code": "TPG4116", "name": "Porous Media and Flow by Laboratory Analysis" },
-          { "code": "TPG4155", "name": "Computer Methods in Engineering" },
-          { "code": "TPG4255", "name": "CO₂ Storage: Operation and Integrity" }
-        ]
-      },
-      {
-        "when": "In progress, autumn 2026",
-        "courses": [
-          { "code": "TPG4215", "name": "Drilling Engineering 2" },
-          { "code": "TPG4245", "name": "Production Wells" },
-          { "code": "TPG4150", "name": "Reservoir Recovery Techniques" },
-          { "code": "TSOL425", "name": "Team Leadership and Technology" }
-        ]
-      },
-      {
-        "when": "Upcoming, spring 2027",
-        "courses": [
-          { "code": "TPG4242", "name": "Drilling Engineering 3" },
-          { "code": "TPG4200", "name": "Subsea Production Systems" },
-          { "code": "", "name": "Two elective courses" }
-        ]
-      }
-    ],
-
-    "skillsTitle": "Skills",
-    "skills": [
-      "<b>Tools:</b> Python, Microsoft Excel, MATLAB, Aspen HYSYS",
-      "<b>Languages:</b> Norwegian (native), English (fluent)"
-    ],
-    "interestsTitle": "Interests",
-    "interests": "Hiking, alpine skiing, cross-country skiing, cooking, reading and travel.",
-    "referencesNote": "References available upon request."
-  }
-
+  ]
 };
 /* CONTENT:END */
 
 /* =========================================================================
-   Below this line is machinery: routing, rendering, the grade chart and
-   the edit mode. You should not need to touch any of it to change words.
+   Below this line is machinery: routing, rendering and the edit mode. You should not need to touch any of it to change words.
    ========================================================================= */
 
 const C  = CONTENT;
@@ -968,7 +679,7 @@ function renderNav(page) {
 }
 
 function navHref(page) {
-  return page === "about" ? "#/" : page === "work" ? "#/projects" : "#/" + page;
+  return page === "work" ? "#/" : "#/" + page;
 }
 
 function renderFoot() {
@@ -1099,7 +810,7 @@ function pageProject(slug) {
   const next = C.projects[i + 1];
 
   return '<article>' +
-    '<a class="back" href="#/projects">← All projects</a>' +
+    '<a class="back" href="#/">← All projects</a>' +
     '<header class="project-head">' +
       '<span class="eyebrow">Project <span data-edit="projects.' + i + '.num">' + p.num +
         '</span> — <span data-edit="projects.' + i + '.kicker">' + p.kicker + "</span></span>" +
@@ -1131,25 +842,6 @@ function pageProject(slug) {
   "</article>";
 }
 
-function expGroup(path, items) {
-  return '<div class="rule-top">' + items.map(function (it, i) {
-    const base = path + "." + i;
-    return '<div class="cv-entry">' +
-      '<div class="cv-when">' + ed(base + ".when") +
-        (it.detail ? "<br>" + ed(base + ".detail") : "") + "</div>" +
-      '<div class="cv-body">' +
-        ed(base + ".role", "h3", "cv-role") +
-        ed(base + ".org", "p", "cv-org") +
-        it.body.map(function (_, bi) { return ed(base + ".body." + bi, "p"); }).join("") +
-        (it.took
-          ? '<div class="result"><span class="label" data-edit="' + base + '.tookLabel">' +
-            it.tookLabel + "</span>" + ed(base + ".took", "p") + "</div>"
-          : "") +
-      "</div>" +
-    "</div>";
-  }).join("") + "</div>";
-}
-
 function pageContact() {
   const s = C.site;
   return "<article>" +
@@ -1165,198 +857,8 @@ function pageContact() {
   "</article>";
 }
 
-function pageExperience() {
-  const x = C.experience;
-  return "<article>" +
-    ed("experience.h1", "h1") +
-    ed("experience.lede", "p", "lede") +
-    expGroup("experience.items", x.items) +
-    ed("experience.involvementTitle", "h2") +
-    expGroup("experience.involvement", x.involvement) +
-  "</article>";
-}
-
-function pageAbout() {
-  const x = C.about;
-  const s = C.site;
-  return "<article>" +
-    ed("about.h1", "h1") +
-    ed("about.lede", "p", "lede") +
-    x.sections.map(function (sec, i) {
-      return ed("about.sections." + i + ".title", "h2") +
-        sec.paras.map(function (_, j) {
-          return ed("about.sections." + i + ".paras." + j, "p");
-        }).join("");
-    }).join("") +
-    ed("about.contactTitle", "h2") +
-    '<ul class="filelist" style="gap:.6rem 2rem;margin-top:.8rem">' +
-      '<li><a href="mailto:' + s.email + '">' + s.email + "</a></li>" +
-      '<li><a href="' + s.linkedin + '">' + s.linkedinLabel + "</a></li>" +
-    "</ul>" +
-  "</article>";
-}
-
-function cvGroup(title, path, items) {
-  return ed(path + "Title", "h2") + '<div class="rule-top">' + items.map(function (it, i) {
-    return '<div class="cv-entry">' +
-      '<div class="cv-when">' + ed(path + "." + i + ".when") + "</div>" +
-      '<div class="cv-body">' +
-        ed(path + "." + i + ".role", "h3", "cv-role") +
-        ed(path + "." + i + ".org", "p", "cv-org") +
-        (it.bullets && it.bullets.length
-          ? "<ul>" + it.bullets.map(function (_, bi) {
-              return ed(path + "." + i + ".bullets." + bi, "li");
-            }).join("") + "</ul>"
-          : "") +
-      "</div>" +
-    "</div>";
-  }).join("") + "</div>";
-}
-
-function pageCV() {
-  const x = C.cv;
-  return "<article>" +
-    '<div class="cv-head"><div>' +
-      ed("cv.h1", "h1") +
-      ed("cv.lede", "p", "lede") +
-    "</div>" +
-    '<figure class="portrait"><img src="' + C.site.portrait + '" alt="' + C.site.portraitAlt + '"></figure>' +
-    "</div>" +
-
-    cvGroup(null, "cv.education", x.education) +
-
-    ed("cv.chartTitle", "h2") +
-    '<div class="chart" id="chart"></div>' +
-
-    cvGroup(null, "cv.work", x.work) +
-    cvGroup(null, "cv.involvement", x.involvement) +
-
-    ed("cv.courseworkTitle", "h2") +
-    '<div class="rule-top">' + x.coursework.map(function (g, i) {
-      return '<div class="cv-entry">' +
-        '<div class="cv-when">' + ed("cv.coursework." + i + ".when") + "</div>" +
-        '<div class="cv-body"><ul class="courses">' + g.courses.map(function (c, ci) {
-          return "<li>" + (c.code
-            ? '<span class="code" data-edit="cv.coursework.' + i + ".courses." + ci + '.code">' + c.code + "</span>"
-            : "") + '<span data-edit="cv.coursework.' + i + ".courses." + ci + '.name">' + c.name + "</span></li>";
-        }).join("") + "</ul></div>" +
-      "</div>";
-    }).join("") + "</div>" +
-
-    ed("cv.skillsTitle", "h2") +
-    "<ul>" + x.skills.map(function (_, i) { return ed("cv.skills." + i, "li"); }).join("") + "</ul>" +
-    ed("cv.interestsTitle", "h2") +
-    ed("cv.interests", "p") +
-    '<p class="entry-meta" style="margin-top:2rem;text-transform:none;letter-spacing:.02em">' +
-      ed("cv.referencesNote") + "</p>" +
-  "</article>";
-}
-
 /* ---------------------------------------------------------------------
-   Grade chart — draws itself from cv.chart.semesters.
-   Add a semester to the content block and the line, the dots, the
-   cumulative average and the data table all follow.
-   --------------------------------------------------------------------- */
-const LETTER = { 5: "A", 4: "B", 3: "C", 2: "D", 1: "E" };
-
-function chartData() {
-  const sem = C.cv.chart.semesters;
-  let runTotal = 0, runCount = 0;
-  return sem.map(function (s) {
-    const avg = s.grades.reduce(function (a, b) { return a + b; }, 0) / s.grades.length;
-    runTotal += s.grades.reduce(function (a, b) { return a + b; }, 0);
-    runCount += s.grades.length;
-    return {
-      label: s.term.slice(0, 3).toUpperCase() + " " + String(s.year).slice(2),
-      term: s.term, year: s.year, n: s.grades.length,
-      avg: avg, cum: runTotal / runCount
-    };
-  });
-}
-
-function renderChart() {
-  const host = $("#chart");
-  if (!host) return;
-  const d = chartData();
-  if (!d.length) return;
-
-  const W = 700, H = 250, L = 30, R = 8, T = 12, B = 30;
-  const iw = W - L - R, ih = H - T - B;
-  const x = function (i) { return L + (d.length === 1 ? iw / 2 : (iw * i) / (d.length - 1)); };
-  const y = function (v) { return T + ih - ((v - 1) / 4) * ih; };
-
-  const shadeFrom = C.cv.chart.shadeFrom;
-  const bandX = shadeFrom > 0 ? (x(shadeFrom - 1) + x(shadeFrom)) / 2 : L;
-
-  const alt = (C.cv.chart.caption || C.cv.chartTitle + ": average grade per semester against the cumulative average, " + d[0].label + " to " + d[d.length - 1].label + ".");
-  let svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' +
-    alt.replace(/"/g, "&quot;") + '">';
-
-  if (shadeFrom < d.length) {
-    svg += '<rect class="band" x="' + bandX + '" y="' + T + '" width="' + (W - R - bandX) +
-           '" height="' + ih + '"></rect>';
-  }
-  for (let g = 1; g <= 5; g++) {
-    svg += '<line class="grid" x1="' + L + '" y1="' + y(g) + '" x2="' + (W - R) + '" y2="' + y(g) + '"></line>';
-    svg += '<text class="tick" x="' + (L - 8) + '" y="' + (y(g) + 3) + '" text-anchor="end">' + LETTER[g] + "</text>";
-  }
-  svg += '<line class="axis" x1="' + L + '" y1="' + (T + ih) + '" x2="' + (W - R) + '" y2="' + (T + ih) + '"></line>';
-
-  const path = function (key) {
-    return d.map(function (p, i) { return (i ? "L" : "M") + x(i) + " " + y(p[key]); }).join(" ");
-  };
-  svg += '<clipPath id="chart-clip"><rect x="0" y="0" width="' + W + '" height="' + H + '"></rect></clipPath>';
-  svg += '<line class="guide" x1="0" y1="' + T + '" x2="0" y2="' + (T + ih) + '"></line>';
-  svg += '<g clip-path="url(#chart-clip)">';
-  svg += '<path class="avgline" d="' + path("cum") + '"></path>';
-  svg += '<path class="line" d="' + path("avg") + '"></path>';
-  svg += "</g>";
-  d.forEach(function (p, i) {
-    svg += '<circle class="dot" cx="' + x(i) + '" cy="' + y(p.avg) + '" r="3.4"></circle>';
-    svg += '<text class="tick" x="' + x(i) + '" y="' + (H - 10) + '" text-anchor="middle">' + p.label + "</text>";
-  });
-  svg += "</svg>";
-
-  const last = d[d.length - 1];
-  host.innerHTML = svg +
-    '<div class="chart-legend">' +
-      "<span><i></i>Semester average</span>" +
-      '<span><i class="dash"></i>Cumulative average, now ' + last.cum.toFixed(2) + "</span>" +
-      (shadeFrom < d.length
-        ? '<span><i class="band"></i><span data-edit="cv.chart.shadeLabel">' +
-          C.cv.chart.shadeLabel + "</span></span>"
-        : "") +
-    "</div>" +
-    (C.cv.chart.caption
-      ? '<figcaption style="margin-top:.9rem"><span data-edit="cv.chart.caption">' +
-        C.cv.chart.caption + "</span></figcaption>"
-      : "") +
-    '<button class="toggle" id="tbl-toggle" aria-expanded="false" aria-controls="tbl-data">' +
-      C.cv.tableShow + "</button>" +
-    '<div id="tbl-data" hidden><div class="tbl-wrap"><table class="tbl">' +
-      "<thead><tr><th>Semester</th><th>Courses</th><th>Semester average</th><th>Cumulative average</th></tr></thead><tbody>" +
-      d.map(function (p) {
-        return "<tr><td>" + p.term + " " + p.year + "</td><td>" + p.n + "</td><td>" +
-          p.avg.toFixed(2) + "</td><td>" + p.cum.toFixed(2) + "</td></tr>";
-      }).join("") +
-    "</tbody></table></div></div>";
-
-  host.insertAdjacentHTML("afterbegin", '<div class="chart-tip" aria-hidden="true"></div>');
-  chartHover(host, d, x, y, W);
-  chartReveal(host, d, x, W);
-
-  const btn = $("#tbl-toggle"), box = $("#tbl-data");
-  btn.addEventListener("click", function () {
-    const open = box.hasAttribute("hidden");
-    if (open) { box.removeAttribute("hidden"); } else { box.setAttribute("hidden", ""); }
-    btn.setAttribute("aria-expanded", String(open));
-    btn.textContent = open ? C.cv.tableHide : C.cv.tableShow;
-  });
-}
-
-/* ---------------------------------------------------------------------
-   Motion — the chart draws itself and the headline numbers count up
-   when they scroll into view. Skipped for reduced motion and edit mode.
+   Motion — the headline numbers count up when they scroll into view. Skipped for reduced motion and edit mode.
    --------------------------------------------------------------------- */
 const CALM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 let seen = null;
@@ -1384,61 +886,6 @@ function tween(ms, step, done) {
     step(1 - Math.pow(1 - t, 3));                  // ease-out cubic
     if (t < 1) requestAnimationFrame(frame); else if (done) done();
   })(t0);
-}
-
-function chartReveal(host, d, x, W) {
-  if (CALM || document.body.classList.contains("editing")) return;
-  const rect = host.querySelector("#chart-clip rect");
-  const dots = host.querySelectorAll(".dot");
-  host.classList.add("pre");
-  rect.setAttribute("width", "0");
-  dots.forEach(function (c) { c.classList.add("hide"); });
-  onVisible(host, function () {
-    host.classList.remove("pre");
-    tween(1600, function (k) {
-      const edge = W * k;
-      rect.setAttribute("width", String(edge));
-      dots.forEach(function (c, i) { if (x(i) <= edge + 2) c.classList.remove("hide"); });
-    }, function () { dots.forEach(function (c) { c.classList.remove("hide"); }); });
-  });
-}
-
-function chartHover(host, d, x, y, W) {
-  const svg = host.querySelector("svg"), tip = host.querySelector(".chart-tip");
-  const guide = svg.querySelector(".guide"), dots = svg.querySelectorAll(".dot");
-  let at = -1;
-  function show(i) {
-    if (i === at) return;
-    at = i;
-    const p = d[i], gx = String(x(i));
-    guide.setAttribute("x1", gx); guide.setAttribute("x2", gx);
-    dots.forEach(function (c, j) { c.classList.toggle("on", j === i); });
-    tip.innerHTML = "<b>" + p.term + " " + p.year + "</b><br>" +
-      "Semester " + p.avg.toFixed(2) + " (" + LETTER[Math.round(p.avg)] + ")<br>" +
-      "Cumulative " + p.cum.toFixed(2) + "<br>" + p.n + (p.n === 1 ? " course" : " courses");
-    const box = svg.getBoundingClientRect(), s = box.width / W;
-    const px = x(i) * s, py = y(p.avg) * (box.height / svg.viewBox.baseVal.height);
-    const tw = tip.offsetWidth, th = tip.offsetHeight;
-    let left = px + 12;
-    if (left + tw > box.width) left = px - tw - 12;
-    tip.style.transform = "translate(" + Math.max(0, left) + "px," + Math.max(0, py - th / 2) + "px)";
-  }
-  svg.addEventListener("pointermove", function (e) {
-    const box = svg.getBoundingClientRect();
-    const vx = (e.clientX - box.left) * (W / box.width);
-    let best = 0;
-    d.forEach(function (_, i) { if (Math.abs(x(i) - vx) < Math.abs(x(best) - vx)) best = i; });
-    host.classList.add("hovering");
-    show(best);
-  });
-  function hide() {
-    host.classList.remove("hovering");
-    dots.forEach(function (c) { c.classList.remove("on"); });
-    at = -1;
-  }
-  // a tap on a phone keeps the label up until the next tap elsewhere
-  svg.addEventListener("pointerleave", function (e) { if (e.pointerType !== "touch") hide(); });
-  document.addEventListener("pointerdown", function (e) { if (!svg.contains(e.target)) hide(); });
 }
 
 /* Count every number inside el up from zero, then restore the exact
@@ -1474,11 +921,6 @@ function animateNumbers() {
 
 function finishMotion() {
   $$("[data-edit]").forEach(function (el) { if (el._countDone) el._countDone(); });
-  $$(".chart.pre").forEach(function (c) {
-    c.classList.remove("pre");
-    const r = c.querySelector("#chart-clip rect"); if (r) r.setAttribute("width", "100%");
-    c.querySelectorAll(".dot").forEach(function (dot) { dot.classList.remove("hide"); });
-  });
 }
 
 /* ---------------------------------------------------------------------
@@ -1495,18 +937,12 @@ function route() {
     const slug = hash.slice(2);
     const p = C.projects.find(function (q) { return q.slug === slug; });
     if (p) { page = "project"; html = pageProject(slug); title = tab(p.title); }
-    else   { html = pageWork(); title = tab("Projects"); }
-  } else if (hash === "experience") {
-    page = "experience"; html = pageExperience(); title = tab(C.experience.title);
-  } else if (hash === "projects") {
-    html = pageWork(); title = tab("Projects");
+    else   { html = pageWork(); title = tab(C.index.title); }
   } else if (hash === "contact") {
     page = "contact"; html = pageContact(); title = tab(C.contact.title);
-  } else if (hash === "cv") {
-    page = "cv"; html = pageCV(); title = tab(C.cv.title);
   } else {
-    // the front page (and #/about, and any unknown address) is About
-    page = "about"; html = pageAbout(); title = tab(C.about.title);
+    // the front page (and #/projects, and any unknown or retired address)
+    html = pageWork(); title = tab(C.index.title);
   }
 
   main.innerHTML = html;
@@ -1515,7 +951,6 @@ function route() {
   document.title = plain.textContent;
   renderNav(page);
   renderFoot();
-  if (page === "cv") renderChart();
   animateNumbers();
   if (document.body.classList.contains("editing")) armEditing();
   main.focus({ preventScroll: true });

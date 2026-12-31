@@ -5,20 +5,18 @@ fonts are embedded in it. Open `index.html` in a browser and it works.
 
 ```
 index.html                       the whole site
-assets/portrait.jpg              photo, used on the CV page
+assets/portrait.jpg              photo, no longer used by the site
 assets/figures/                  the project plots, loaded only on project pages
 assets/og-card.png               the 1200 × 630 image shown when the link is shared
 ```
 
-The site has five sections, all inside that one file:
+The site has three kinds of page, all inside that one file:
 
-| Address            | Page                                              |
-|--------------------|---------------------------------------------------|
-| `#/`               | About and contact, the front page (also `#/about`) |
-| `#/projects`       | The intro and the five-project register            |
-| `#/p/<name>`       | One project, e.g. `#/p/material-balance`           |
-| `#/experience`     | Summer jobs                                        |
-| `#/cv`             | Full CV, including the grade chart                 |
+| Address       | Page                                                   |
+|---------------|--------------------------------------------------------|
+| `#/`          | Technical projects, the front page (also `#/projects`) |
+| `#/p/<name>`  | One project, e.g. `#/p/material-balance`               |
+| `#/contact`   | Email and LinkedIn                                     |
 
 Each of those is a real, linkable address. You can send someone
 `.../#/p/drilling-advisor` and they land on that project.
@@ -64,13 +62,6 @@ structural. Both editing methods write to the same block, so you can mix them fr
   paragraph, copy an existing `{ "t": "p", "v": "..." }` and change the text.
 - **A table row** with `"pick": true` is shaded and marked — that is the option that was
   chosen.
-- **The grade chart draws itself** from `cv.chart.semesters`. Add a semester like this and
-  the line, the dots, the cumulative average and the data table all follow:
-  ```json
-  { "term": "Autumn", "year": "2026", "grades": [4, 5, 4, 3] }
-  ```
-  Grades are numbers: A=5, B=4, C=3, D=2, E=1. `shadeFrom` is the index of the first
-  semester shaded as specialisation courses (0 is the first semester).
 
 ---
 
@@ -122,8 +113,5 @@ Then open `http://localhost:4173`. Double-clicking `index.html` also works.
   equations in the site this one is modelled on.
 - **Light mode only**, deliberately. `color-scheme: light` is declared so browsers do not
   auto-invert it.
-- **Printing** drops the navigation, the download bars and the buttons. The CV page prints
-  as a CV.
-- **Accessibility**: skip link, visible focus rings, sequential headings, a text
-  alternative for the grade chart (the "Show the figures as a table" toggle), and all text
-  clearing WCAG AA on the paper background.
+- **Printing** drops the navigation, the download bars and the buttons.
+- **Accessibility**: skip link, visible focus rings, sequential headings, and all text clearing WCAG AA on the paper background.
